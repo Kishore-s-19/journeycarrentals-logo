@@ -5,3 +5,6 @@ desktop.ini
 ~$*
 *.tmp
 *.bak
+
+# Old v3-v7 archive (kept locally only, removed from GitHub main)
+JOURNEY_CAR_RENTALS_BRAND_IDENTITY/
